@@ -16,17 +16,24 @@ st.set_page_config(
 # --- Custom Styling ---
 st.markdown("""
     <style>
-    .main {
-        background-color: #f8f9fa;
+    /* Metric Card Styling */
+    [data-testid="stMetricValue"] {
+        font-size: 28px;
+        color: #008080; /* Teal/Hospital accent */
     }
-    .stMetric {
-        background-color: #ffffff;
-        padding: 15px;
-        border-radius: 10px;
-        box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    [data-testid="stMetricLabel"] {
+        font-weight: 600;
+        font-size: 16px;
     }
+    /* Section Headers */
+    .stMarkdown h3 {
+        color: #008080;
+        border-bottom: 2px solid #008080;
+        padding-bottom: 5px;
+    }
+    /* Info Box Styling */
     .stAlert {
-        border-radius: 10px;
+        border-left: 5px solid #008080;
     }
     </style>
     """, unsafe_allow_html=True)
