@@ -234,4 +234,4 @@ with tab3:
 
 # --- Footer ---
 st.divider()
-st.caption("Developed by Antigravity AI for HealthSecure Hospitals Pvt. Ltd. | B.Tech CSE Project")
+st.caption("Blockchain based medical record System at Healthcare Hospital Pvt.Ltd")
